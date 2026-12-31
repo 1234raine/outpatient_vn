@@ -1,0 +1,6 @@
+{
+  "name": "Emmie — Scene 1",
+  "description": "A minimal indie visual novel told from Emmie's point of view in a dim hospital observation room.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
